@@ -50,16 +50,16 @@ MonoBehaviour:
     m_Values:
     - position: {x: -1, y: -1, z: -1}
       index: 0
-      probeCount: 1024
+      probeCount: 1280
       minSubdiv: 0
       indexChunkCount: 1
       shChunkCount: 1
-      bricksCount: 16
+      bricksCount: 20
       indirectionEntryInfo:
-      - positionInBricks: {x: -27, y: -27, z: -27}
+      - positionInBricks: {x: -9, y: -9, z: -9}
         minSubdiv: 0
-        minBrickPos: {x: 21, y: 24, z: 21}
-        maxBrickPosPlusOne: {x: 28, y: 28, z: 28}
+        minBrickPos: {x: 3, y: 6, z: 3}
+        maxBrickPosPlusOne: {x: 10, y: 10, z: 10}
         hasMinMax: 1
         hasOnlyBiggerBricks: 0
     - position: {x: -1, y: -1, z: 0}
@@ -70,24 +70,24 @@ MonoBehaviour:
       shChunkCount: 1
       bricksCount: 10
       indirectionEntryInfo:
-      - positionInBricks: {x: -27, y: -27, z: 0}
+      - positionInBricks: {x: -9, y: -9, z: 0}
         minSubdiv: 0
-        minBrickPos: {x: 21, y: 24, z: 0}
-        maxBrickPosPlusOne: {x: 28, y: 28, z: 4}
+        minBrickPos: {x: 3, y: 6, z: 0}
+        maxBrickPosPlusOne: {x: 10, y: 10, z: 4}
         hasMinMax: 1
         hasOnlyBiggerBricks: 0
     - position: {x: -1, y: 0, z: -1}
       index: 2
-      probeCount: 2048
+      probeCount: 2240
       minSubdiv: 0
       indexChunkCount: 1
       shChunkCount: 1
-      bricksCount: 32
+      bricksCount: 35
       indirectionEntryInfo:
-      - positionInBricks: {x: -27, y: 0, z: -27}
+      - positionInBricks: {x: -9, y: 0, z: -9}
         minSubdiv: 0
-        minBrickPos: {x: 21, y: 0, z: 21}
-        maxBrickPosPlusOne: {x: 28, y: 4, z: 28}
+        minBrickPos: {x: 3, y: 0, z: 3}
+        maxBrickPosPlusOne: {x: 10, y: 4, z: 10}
         hasMinMax: 1
         hasOnlyBiggerBricks: 0
     - position: {x: -1, y: 0, z: 0}
@@ -98,24 +98,24 @@ MonoBehaviour:
       shChunkCount: 1
       bricksCount: 18
       indirectionEntryInfo:
-      - positionInBricks: {x: -27, y: 0, z: 0}
+      - positionInBricks: {x: -9, y: 0, z: 0}
         minSubdiv: 0
-        minBrickPos: {x: 21, y: 0, z: 0}
-        maxBrickPosPlusOne: {x: 28, y: 4, z: 4}
+        minBrickPos: {x: 3, y: 0, z: 0}
+        maxBrickPosPlusOne: {x: 10, y: 4, z: 4}
         hasMinMax: 1
         hasOnlyBiggerBricks: 0
     - position: {x: 0, y: -1, z: -1}
       index: 1
-      probeCount: 704
+      probeCount: 896
       minSubdiv: 0
       indexChunkCount: 1
       shChunkCount: 1
-      bricksCount: 11
+      bricksCount: 14
       indirectionEntryInfo:
-      - positionInBricks: {x: 0, y: -27, z: -27}
+      - positionInBricks: {x: 0, y: -9, z: -9}
         minSubdiv: 0
-        minBrickPos: {x: 0, y: 24, z: 21}
-        maxBrickPosPlusOne: {x: 4, y: 28, z: 28}
+        minBrickPos: {x: 0, y: 6, z: 3}
+        maxBrickPosPlusOne: {x: 4, y: 10, z: 10}
         hasMinMax: 1
         hasOnlyBiggerBricks: 0
     - position: {x: 0, y: -1, z: 0}
@@ -126,24 +126,24 @@ MonoBehaviour:
       shChunkCount: 1
       bricksCount: 7
       indirectionEntryInfo:
-      - positionInBricks: {x: 0, y: -27, z: 0}
+      - positionInBricks: {x: 0, y: -9, z: 0}
         minSubdiv: 0
-        minBrickPos: {x: 0, y: 24, z: 0}
-        maxBrickPosPlusOne: {x: 4, y: 28, z: 4}
+        minBrickPos: {x: 0, y: 6, z: 0}
+        maxBrickPosPlusOne: {x: 4, y: 10, z: 4}
         hasMinMax: 1
         hasOnlyBiggerBricks: 0
     - position: {x: 0, y: 0, z: -1}
       index: 3
-      probeCount: 1472
+      probeCount: 1664
       minSubdiv: 0
       indexChunkCount: 1
       shChunkCount: 1
-      bricksCount: 23
+      bricksCount: 26
       indirectionEntryInfo:
-      - positionInBricks: {x: 0, y: 0, z: -27}
+      - positionInBricks: {x: 0, y: 0, z: -9}
         minSubdiv: 0
-        minBrickPos: {x: 0, y: 0, z: 21}
-        maxBrickPosPlusOne: {x: 4, y: 4, z: 28}
+        minBrickPos: {x: 0, y: 0, z: 3}
+        maxBrickPosPlusOne: {x: 4, y: 4, z: 10}
         hasMinMax: 1
         hasOnlyBiggerBricks: 0
     - position: {x: 0, y: 0, z: 0}
@@ -191,7 +191,7 @@ MonoBehaviour:
     m_Keys:
     - Default
     m_Values:
-    - sceneHash: -1633183934
+    - sceneHash: -79283374
       cellDataAsset:
         m_AssetGUID: 7fe3778253cd5b640b21882dfd4acf98
         m_StreamableAssetPath: APVStreamingAssets\fd31e928024c8c145b4ffe154448f59c\7fe3778253cd5b640b21882dfd4acf98.bytes
@@ -272,20 +272,20 @@ MonoBehaviour:
       m_Keys: 0000000004000000020000000600000001000000050000000300000007000000
       m_Values:
       - offset: 0
-        elementCount: 16
-      - offset: 256
+        elementCount: 20
+      - offset: 320
         elementCount: 10
-      - offset: 416
-        elementCount: 32
-      - offset: 928
+      - offset: 480
+        elementCount: 35
+      - offset: 1040
         elementCount: 18
-      - offset: 1216
-        elementCount: 11
-      - offset: 1392
+      - offset: 1328
+        elementCount: 14
+      - offset: 1552
         elementCount: 7
-      - offset: 1504
-        elementCount: 23
-      - offset: 1872
+      - offset: 1664
+        elementCount: 26
+      - offset: 2080
         elementCount: 13
     m_Asset: {fileID: 4900000, guid: 023797ae403642d459cc5d447f62639d, type: 3}
   cellSupportDataAsset:
@@ -318,7 +318,7 @@ MonoBehaviour:
   globalBounds:
     m_Center: {x: -4.5, y: 0, z: -4.5}
     m_Extent: {x: 13.5, y: 9, z: 13.5}
-  bakedSimplificationLevels: 3
+  bakedSimplificationLevels: 2
   bakedMinDistanceBetweenProbes: 1
   bakedProbeOcclusion: 0
   bakedSkyOcclusionValue: 1
@@ -349,7 +349,7 @@ MonoBehaviour:
   version: 2
   freezePlacement: 0
   probeOffset: {x: 0, y: 0, z: 0}
-  simplificationLevels: 3
+  simplificationLevels: 2
   minDistanceBetweenProbes: 1
   renderersLayerMask:
     serializedVersion: 2
