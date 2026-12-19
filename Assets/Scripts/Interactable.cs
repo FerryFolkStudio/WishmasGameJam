@@ -5,6 +5,7 @@ using UnityEngine.SceneManagement;
 public class Interactable : MonoBehaviour
 {
     private Scene currentScene;
+    public GameObject player;
 
     private void Start()
     {
@@ -23,6 +24,8 @@ public class Interactable : MonoBehaviour
             if (gameObject.name == "ChristmasTree")
             {
                 gameObject.tag = "InteractedObject";
+
+                player.GetComponent<CompleteScreen>().Complete();
 
                 gameObject.SetActive(false);
 
