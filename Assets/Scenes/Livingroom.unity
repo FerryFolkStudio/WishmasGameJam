@@ -134,15 +134,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.w
-      value: 0
+      value: 11.097201
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.y
-      value: 8.97e-43
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_UseBoundingSphereOverride
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1333126992802489755, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_Name
@@ -150,23 +150,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.w
-      value: 0
+      value: 11.054005
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.x
-      value: 2.4653793e-32
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.y
-      value: 1.3e-44
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.z
-      value: NaN
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_UseBoundingSphereOverride
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8538958643870545625, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_LocalPosition.x
@@ -936,7 +936,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.w
-      value: -316426750
+      value: 11.097201
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.x
@@ -944,15 +944,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.y
-      value: -2.1170444e-21
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.z
-      value: 9e-43
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_UseBoundingSphereOverride
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1333126992802489755, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_Name
@@ -960,19 +960,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.w
-      value: NaN
+      value: 11.054005
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.x
-      value: 9.01e-43
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.y
-      value: 1.57e-43
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_UseBoundingSphereOverride
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8538958643870545625, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4083,7 +4083,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.w
-      value: 2
+      value: 11.097201
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.x
@@ -4091,11 +4091,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.z
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_UseBoundingSphereOverride
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1333126992802489755, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_Name
@@ -4103,15 +4103,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.w
-      value: 0
+      value: 11.054005
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.y
-      value: 8.07e-43
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_UseBoundingSphereOverride
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8538958643870545625, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4901,39 +4901,43 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.w
-      value: 0
+      value: 11.097201
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.y
-      value: 8.97e-43
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_UseBoundingSphereOverride
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1333126992802489755, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_Name
       value: Window (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 5701289097417950731, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.w
-      value: 0
+      value: 11.054005
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.x
-      value: 3.9443045e-31
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.y
-      value: 1.3e-44
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.z
-      value: NaN
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_UseBoundingSphereOverride
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8538958643870545625, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5225,7 +5229,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.w
-      value: 0
+      value: 11.097201
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.y
@@ -5233,7 +5237,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_UseBoundingSphereOverride
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1333126992802489755, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_Name
@@ -5241,19 +5245,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.w
-      value: 3.5086242e+13
+      value: 11.054005
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.x
-      value: NaN
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.y
-      value: 7.71e-43
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_UseBoundingSphereOverride
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8538958643870545625, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5711,15 +5715,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.w
-      value: 0
+      value: 11.097201
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.y
-      value: 7.17e-43
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1204016174972423084, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_UseBoundingSphereOverride
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1333126992802489755, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_Name
@@ -5727,15 +5731,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.w
-      value: 0
+      value: 11.054005
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_BoundingSphereOverride.y
-      value: 7.17e-43
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7924735006920629612, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_UseBoundingSphereOverride
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8538958643870545625, guid: 9caa20efc4f397e43af477d679bc3b69, type: 3}
       propertyPath: m_LocalPosition.x
