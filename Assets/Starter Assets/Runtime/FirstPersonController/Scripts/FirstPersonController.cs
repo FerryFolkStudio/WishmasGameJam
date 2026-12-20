@@ -21,7 +21,12 @@ namespace StarterAssets
 		[Tooltip("Acceleration and deceleration")]
 		public float SpeedChangeRate = 10.0f;
 
-		[Space(10)]
+        public AudioSource footstepAudio;
+        [SerializeField] private float footstepGap = 0.15f;
+        private float footstepTimer = 0f;
+
+
+        [Space(10)]
 		[Tooltip("The height the player can jump")]
 		public float JumpHeight = 1.2f;
 		[Tooltip("The character uses its own gravity value. The engine default is -9.81f")]
@@ -192,13 +197,34 @@ namespace StarterAssets
 			{
 				// move
 				inputDirection = transform.right * _input.move.x + transform.forward * _input.move.y;
-			}
 
-			// move the player
-			_controller.Move(inputDirection.normalized * (_speed * Time.deltaTime) + new Vector3(0.0f, _verticalVelocity, 0.0f) * Time.deltaTime);
-		}
+            }
 
-		private void JumpAndGravity()
+            // move the player
+            _controller.Move(inputDirection.normalized * (_speed * Time.deltaTime) + new Vector3(0.0f, _verticalVelocity, 0.0f) * Time.deltaTime);
+
+            // footstep sounds
+            if (_input.move != Vector2.zero && Grounded && Time.timeScale > 0f)
+            {
+                if (!footstepAudio.isPlaying)
+                {
+                    footstepTimer -= Time.deltaTime;
+
+                    if (footstepTimer <= 0f)
+                    {
+                        footstepAudio.Play();
+                        footstepTimer = footstepGap;
+                    }
+                }
+            }
+            else
+            {
+                footstepAudio.Stop();
+                footstepTimer = 0f;
+            }
+        }
+
+        private void JumpAndGravity()
 		{
 			if (Grounded)
 			{

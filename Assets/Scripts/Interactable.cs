@@ -6,6 +6,9 @@ public class Interactable : MonoBehaviour
 {
     private Scene currentScene;
     public GameObject player;
+    public GameObject present1;
+    public GameObject present2;
+    public GameObject present3;
 
     private void Start()
     {
@@ -27,7 +30,9 @@ public class Interactable : MonoBehaviour
 
                 player.GetComponent<CompleteScreen>().OnComplete();
 
-                gameObject.SetActive(false);
+                present1.SetActive(true);
+                present2.SetActive(true);
+                present3.SetActive(true);
 
             }
         }
