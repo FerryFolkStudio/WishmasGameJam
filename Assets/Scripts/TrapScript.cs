@@ -19,7 +19,6 @@ public class TrapScript : MonoBehaviour
             deathCone.SetActive(true);
             trapLight.SetActive(true);
             deathCone.transform.localScale += new Vector3(0, 0, coneGrowthRate) * Time.deltaTime;
-            //increase trapLight emission range over time
             Light light = trapLight.GetComponent<Light>();
             light.range += lightGrowthRate * Time.deltaTime;
         }
@@ -28,10 +27,8 @@ public class TrapScript : MonoBehaviour
         {
             deathCone.SetActive(false);
             trapLight.SetActive(false);
-            //reset trapLight emission range
             Light light = trapLight.GetComponent<Light>();
             light.range = 0;
-            //reset deathCone scale
             deathCone.transform.localScale = new Vector3(100, 100, 0);
         }
     }
