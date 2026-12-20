@@ -1034,12 +1034,20 @@ PrefabInstance:
     m_TransformParent: {fileID: 1668085552}
     m_Modifications:
     - target: {fileID: 213931568077356157, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.056
+      objectReference: {fileID: 0}
+    - target: {fileID: 213931568077356157, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.255
+      value: 0.05
       objectReference: {fileID: 0}
     - target: {fileID: 213931568077356157, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.127
+      value: -0.367
+      objectReference: {fileID: 0}
+    - target: {fileID: 4296294576976843608, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6435996932005499010, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: gameOverUI
@@ -1096,6 +1104,10 @@ PrefabInstance:
     - target: {fileID: 7707558876062132032, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9207405456459671804, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
+      propertyPath: coneGrowthRate
+      value: 25
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1241,6 +1253,7 @@ MonoBehaviour:
   m_Script: {fileID: 1922860333}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.HighDefinition.Runtime::UnityEngine.Rendering.HighDefinition.SceneObjectIDMapSceneAsset
+  m_Entries: []
 --- !u!4 &257974960
 Transform:
   m_ObjectHideFlags: 19
@@ -1537,12 +1550,20 @@ PrefabInstance:
     m_TransformParent: {fileID: 1292434014}
     m_Modifications:
     - target: {fileID: 213931568077356157, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 213931568077356157, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.255
+      value: -0.002
       objectReference: {fileID: 0}
     - target: {fileID: 213931568077356157, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.127
+      value: -0.372
+      objectReference: {fileID: 0}
+    - target: {fileID: 4296294576976843608, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6435996932005499010, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: gameOverUI
@@ -1566,7 +1587,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7707558876062132032, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.322
+      value: 0.338
       objectReference: {fileID: 0}
     - target: {fileID: 7707558876062132032, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1599,6 +1620,10 @@ PrefabInstance:
     - target: {fileID: 7707558876062132032, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9207405456459671804, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
+      propertyPath: coneGrowthRate
+      value: 25
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1842,6 +1867,7 @@ MonoBehaviour:
   m_Script: {fileID: 993095486}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.HighDefinition.Runtime::UnityEngine.Rendering.HighDefinition.SceneObjectIDMapSceneAsset
+  m_Entries: []
 --- !u!4 &521810962
 Transform:
   m_ObjectHideFlags: 19
@@ -2847,6 +2873,7 @@ MonoBehaviour:
   m_Script: {fileID: 956800019}
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.HighDefinition.Runtime::UnityEngine.Rendering.HighDefinition.SceneObjectIDMapSceneAsset
+  m_Entries: []
 --- !u!4 &694028768
 Transform:
   m_ObjectHideFlags: 19
@@ -2871,12 +2898,24 @@ PrefabInstance:
     m_TransformParent: {fileID: 381232202}
     m_Modifications:
     - target: {fileID: 213931568077356157, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.021
+      objectReference: {fileID: 0}
+    - target: {fileID: 213931568077356157, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.255
+      value: 0.016
       objectReference: {fileID: 0}
     - target: {fileID: 213931568077356157, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.127
+      value: -0.353
+      objectReference: {fileID: 0}
+    - target: {fileID: 4296294576976843608, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5479985324512967459, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6435996932005499010, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: gameOverUI
@@ -2933,6 +2972,10 @@ PrefabInstance:
     - target: {fileID: 7707558876062132032, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9207405456459671804, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
+      propertyPath: coneGrowthRate
+      value: 25
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3782,12 +3825,20 @@ PrefabInstance:
     m_TransformParent: {fileID: 614838747}
     m_Modifications:
     - target: {fileID: 213931568077356157, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 213931568077356157, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.255
+      value: 0.008
       objectReference: {fileID: 0}
     - target: {fileID: 213931568077356157, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.127
+      value: -0.42
+      objectReference: {fileID: 0}
+    - target: {fileID: 4296294576976843608, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6435996932005499010, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: gameOverUI
@@ -3844,6 +3895,10 @@ PrefabInstance:
     - target: {fileID: 7707558876062132032, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9207405456459671804, guid: 6b80d34cc8f98414fa892f02aa6751c3, type: 3}
+      propertyPath: coneGrowthRate
+      value: 25
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

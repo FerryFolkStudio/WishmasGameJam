@@ -26,7 +26,6 @@ public class TrapScript : MonoBehaviour
         else
         {
             deathCone.SetActive(false);
-            trapLight.SetActive(false);
             Light light = trapLight.GetComponent<Light>();
             light.range = 0;
             deathCone.transform.localScale = new Vector3(100, 100, 0);
