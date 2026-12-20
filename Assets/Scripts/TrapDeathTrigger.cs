@@ -10,7 +10,7 @@ public class TrapDeathTrigger : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            gameOverUI.SetActive(true);
+            other.gameObject.GetComponent<GameOver>().OnGameOver();
         }
     }
 }

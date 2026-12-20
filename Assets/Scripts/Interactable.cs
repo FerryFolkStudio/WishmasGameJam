@@ -25,7 +25,7 @@ public class Interactable : MonoBehaviour
             {
                 gameObject.tag = "InteractedObject";
 
-                player.GetComponent<CompleteScreen>().Complete();
+                player.GetComponent<CompleteScreen>().OnComplete();
 
                 gameObject.SetActive(false);
 

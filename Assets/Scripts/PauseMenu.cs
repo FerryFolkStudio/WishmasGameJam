@@ -22,18 +22,6 @@ public class PauseMenu : MonoBehaviour
         }
     }
 
-    void Update()
-    {
-        if (isPaused && EventSystem.current.currentSelectedGameObject == null)
-        {
-            Cursor.visible = true;
-        }
-        else
-        {
-            Cursor.visible = false;
-        }
-    }
-
     public void Resume()
     {
         EventSystem.current.SetSelectedGameObject(null);
@@ -59,7 +47,7 @@ public class PauseMenu : MonoBehaviour
         Time.timeScale = 0f;
         isPaused = true;
         Cursor.lockState = CursorLockMode.None;
-        Cursor.visible = false;
+        Cursor.visible = true;
     }
 
     public void LoadMenu()
