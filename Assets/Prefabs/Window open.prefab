@@ -78,13 +78,13 @@ Light:
   serializedVersion: 12
   m_Type: 3
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 1.9808398
+  m_Intensity: 1.9808397
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D: {x: 0.5, y: 0.5}
   m_Shadows:
-    m_Type: 0
+    m_Type: 1
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
@@ -119,11 +119,11 @@ Light:
   m_RenderingLayerMask: 1
   m_Lightmapping: 2
   m_LightShadowCasterMode: 2
-  m_AreaSize: {x: 1.35, y: 1.73}
+  m_AreaSize: {x: 1.21, y: 1.74}
   m_BounceIntensity: 1
   m_ColorTemperature: 9653
   m_UseColorTemperature: 1
-  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 11.097201}
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 11.059682}
   m_UseBoundingSphereOverride: 1
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
@@ -301,7 +301,7 @@ Transform:
   m_GameObject: {fileID: 4827731087135282733}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: -0.0000023841858, y: 0.0000032186508, z: 0.024966002}
+  m_LocalPosition: {x: -0, y: 0.0000032186508, z: 0.049}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -318,7 +318,7 @@ Light:
   serializedVersion: 12
   m_Type: 3
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 1.4573779
+  m_Intensity: 1.457378
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -359,11 +359,11 @@ Light:
   m_RenderingLayerMask: 1
   m_Lightmapping: 2
   m_LightShadowCasterMode: 2
-  m_AreaSize: {x: 1.26, y: 1.69}
+  m_AreaSize: {x: 1.1, y: 1.56}
   m_BounceIntensity: 1
   m_ColorTemperature: 9653
   m_UseColorTemperature: 1
-  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 11.054005}
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 10.954411}
   m_UseBoundingSphereOverride: 1
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
@@ -573,6 +573,14 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 80bcb9be43db3e6468d0d32abe440e52, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 80bcb9be43db3e6468d0d32abe440e52, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 80bcb9be43db3e6468d0d32abe440e52, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: 80bcb9be43db3e6468d0d32abe440e52, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
